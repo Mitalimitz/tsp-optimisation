@@ -1,0 +1,13 @@
+Algorithm,Settings,Mean length (5 runs)
+SA,"start_temp=10, cooling=0.999",587.48
+SA,"start_temp=10, cooling=0.9995",593.91
+SA,"start_temp=50, cooling=0.999",591.35
+SA,"start_temp=50, cooling=0.9995",588.66
+SA,"start_temp=200, cooling=0.999",603.4
+SA,"start_temp=200, cooling=0.9995",599.02
+GA,"pop_size=50, mutation_rate=0.1",641.07
+GA,"pop_size=50, mutation_rate=0.3",622.26
+GA,"pop_size=50, mutation_rate=0.5",599.39
+GA,"pop_size=100, mutation_rate=0.1",687.75
+GA,"pop_size=100, mutation_rate=0.3",637.84
+GA,"pop_size=100, mutation_rate=0.5",710.48
