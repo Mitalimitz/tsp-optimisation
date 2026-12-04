@@ -1,0 +1,5 @@
+Crossover,Mutation,Mean length,Std
+OX,2-opt,619.44,37.33
+OX,Swap,772.5,72.88
+PMX,2-opt,624.18,16.8
+PMX,Swap,828.86,78.12

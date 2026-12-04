@@ -1,0 +1,6 @@
+Cities,SA mean,GA mean,p-value,Result (p < 0.05)
+10,290.31,290.31,,Identical results
+20,386.52,386.5,0.607304,Not significant
+30,468.62,466.81,0.755118,Not significant
+40,521.44,514.11,0.273894,Not significant
+50,596.96,611.71,0.011228,Significant
